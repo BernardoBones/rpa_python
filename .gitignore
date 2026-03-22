@@ -1,0 +1,41 @@
+# Ambiente virtual
+venv/
+.env
+
+# Credenciais OAuth
+token.json
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# PDFs gerados
+*.pdf
+/faturas/
+C:/temp/faturas/
+
+# Banco de dados local
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Fakturama workspace local
+fakturama_ws/
